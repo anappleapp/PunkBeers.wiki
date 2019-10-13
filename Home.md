@@ -7,4 +7,4 @@ Welcome to the PunkBeers wiki!
 * Run heavy tasks in background.
 * Concurrency in Core Data.
 ![](https://github.com/anappleapp/PunkBeers/blob/master/Images/mainView.png)
-https://github.com/anappleapp/PunkBeers/blob/master/Images/ListView.png
+![](https://github.com/anappleapp/PunkBeers/blob/master/Images/ListView.png)
